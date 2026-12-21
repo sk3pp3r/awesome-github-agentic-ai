@@ -241,6 +241,7 @@ This list collects the official material plus the GitHub docs and community reso
 - 🛡️ [Repository Rulesets](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets) - Enforce reviews, status checks, and restrictions on what agent-authored changes can merge.
 - ✋ [Deployment Environments](https://docs.github.com/en/actions/how-tos/deploy/configure-and-manage-deployments/manage-environments) - Required reviewers and protection rules for human-in-the-loop approval gates.
 - 🧪 [Agent QA](https://github.com/vostride/agent-qa) - MCP-enabled web and mobile regression testing for software produced by coding agents; complements, but does not replace, agent-output or trajectory evaluation.
+- 📝 [GH-600 MCP and agent guardrails](https://nextgencertprep.com/tools/gh-600-mcp-cheat-sheet/) - Review MCP tool permissions and approval gates, then check your reasoning with six free questions and explanations.
 
 ### 🎯 Hands-On Build Checklist
 
